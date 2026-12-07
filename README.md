@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/annumishra8650/leetcode-submission/tree/master/0035-search-insert-position) |
 | [0169-majority-element](https://github.com/annumishra8650/leetcode-submission/tree/master/0169-majority-element) |
+| [0219-contains-duplicate-ii](https://github.com/annumishra8650/leetcode-submission/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/annumishra8650/leetcode-submission/tree/master/0228-summary-ranges) |
 | [0283-move-zeroes](https://github.com/annumishra8650/leetcode-submission/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/annumishra8650/leetcode-submission/tree/master/0349-intersection-of-two-arrays) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/annumishra8650/leetcode-submission/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/annumishra8650/leetcode-submission/tree/master/0205-isomorphic-strings) |
+| [0219-contains-duplicate-ii](https://github.com/annumishra8650/leetcode-submission/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/annumishra8650/leetcode-submission/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/annumishra8650/leetcode-submission/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/annumishra8650/leetcode-submission/tree/master/0383-ransom-note) |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/annumishra8650/leetcode-submission/tree/master/0219-contains-duplicate-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/annumishra8650/leetcode-submission/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/annumishra8650/leetcode-submission/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/annumishra8650/leetcode-submission/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
