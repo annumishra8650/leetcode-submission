@@ -271,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/annumishra8650/leetcode-submission/tree/master/0338-counting-bits) |
+| [0401-binary-watch](https://github.com/annumishra8650/leetcode-submission/tree/master/0401-binary-watch) |
 ## Graph Theory
 |  |
 | ------- |
@@ -287,4 +288,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/annumishra8650/leetcode-submission/tree/master/2097-valid-arrangement-of-pairs) |
+## Backtracking
+|  |
+| ------- |
+| [0401-binary-watch](https://github.com/annumishra8650/leetcode-submission/tree/master/0401-binary-watch) |
 <!---LeetCode Topics End-->
