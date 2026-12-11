@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/annumishra8650/leetcode-submission/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/annumishra8650/leetcode-submission/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/annumishra8650/leetcode-submission/tree/master/0349-intersection-of-two-arrays) |
+| [0414-third-maximum-number](https://github.com/annumishra8650/leetcode-submission/tree/master/0414-third-maximum-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/annumishra8650/leetcode-submission/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/annumishra8650/leetcode-submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/annumishra8650/leetcode-submission/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/annumishra8650/leetcode-submission/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/annumishra8650/leetcode-submission/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/annumishra8650/leetcode-submission/tree/master/0349-intersection-of-two-arrays) |
+| [0414-third-maximum-number](https://github.com/annumishra8650/leetcode-submission/tree/master/0414-third-maximum-number) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/annumishra8650/leetcode-submission/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/annumishra8650/leetcode-submission/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/annumishra8650/leetcode-submission/tree/master/3947-maximum-number-of-items-from-sale-ii) |
