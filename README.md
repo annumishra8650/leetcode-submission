@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/annumishra8650/leetcode-submission/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/annumishra8650/leetcode-submission/tree/master/0263-ugly-number) |
 | [0367-valid-perfect-square](https://github.com/annumishra8650/leetcode-submission/tree/master/0367-valid-perfect-square) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/annumishra8650/leetcode-submission/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/annumishra8650/leetcode-submission/tree/master/0412-fizz-buzz) |
 | [1352-product-of-the-last-k-numbers](https://github.com/annumishra8650/leetcode-submission/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/annumishra8650/leetcode-submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/annumishra8650/leetcode-submission/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/annumishra8650/leetcode-submission/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/annumishra8650/leetcode-submission/tree/master/0392-is-subsequence) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/annumishra8650/leetcode-submission/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/annumishra8650/leetcode-submission/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/annumishra8650/leetcode-submission/tree/master/0412-fizz-buzz) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/annumishra8650/leetcode-submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0338-counting-bits](https://github.com/annumishra8650/leetcode-submission/tree/master/0338-counting-bits) |
 | [0401-binary-watch](https://github.com/annumishra8650/leetcode-submission/tree/master/0401-binary-watch) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/annumishra8650/leetcode-submission/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Graph Theory
 |  |
 | ------- |
