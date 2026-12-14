@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/annumishra8650/leetcode-submission/tree/master/0414-third-maximum-number) |
 | [0500-keyboard-row](https://github.com/annumishra8650/leetcode-submission/tree/master/0500-keyboard-row) |
 | [0561-array-partition](https://github.com/annumishra8650/leetcode-submission/tree/master/0561-array-partition) |
+| [0628-maximum-product-of-three-numbers](https://github.com/annumishra8650/leetcode-submission/tree/master/0628-maximum-product-of-three-numbers) |
 | [1352-product-of-the-last-k-numbers](https://github.com/annumishra8650/leetcode-submission/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/annumishra8650/leetcode-submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/annumishra8650/leetcode-submission/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0405-convert-a-number-to-hexadecimal](https://github.com/annumishra8650/leetcode-submission/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/annumishra8650/leetcode-submission/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/annumishra8650/leetcode-submission/tree/master/0509-fibonacci-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/annumishra8650/leetcode-submission/tree/master/0628-maximum-product-of-three-numbers) |
 | [1352-product-of-the-last-k-numbers](https://github.com/annumishra8650/leetcode-submission/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/annumishra8650/leetcode-submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/annumishra8650/leetcode-submission/tree/master/3360-stone-removal-game) |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/annumishra8650/leetcode-submission/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/annumishra8650/leetcode-submission/tree/master/0414-third-maximum-number) |
 | [0561-array-partition](https://github.com/annumishra8650/leetcode-submission/tree/master/0561-array-partition) |
+| [0628-maximum-product-of-three-numbers](https://github.com/annumishra8650/leetcode-submission/tree/master/0628-maximum-product-of-three-numbers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/annumishra8650/leetcode-submission/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/annumishra8650/leetcode-submission/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/annumishra8650/leetcode-submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
