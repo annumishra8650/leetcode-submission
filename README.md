@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/annumishra8650/leetcode-submission/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/annumishra8650/leetcode-submission/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/annumishra8650/leetcode-submission/tree/master/0414-third-maximum-number) |
+| [0500-keyboard-row](https://github.com/annumishra8650/leetcode-submission/tree/master/0500-keyboard-row) |
 | [0561-array-partition](https://github.com/annumishra8650/leetcode-submission/tree/master/0561-array-partition) |
 | [1352-product-of-the-last-k-numbers](https://github.com/annumishra8650/leetcode-submission/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/annumishra8650/leetcode-submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/annumishra8650/leetcode-submission/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/annumishra8650/leetcode-submission/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/annumishra8650/leetcode-submission/tree/master/0409-longest-palindrome) |
+| [0500-keyboard-row](https://github.com/annumishra8650/leetcode-submission/tree/master/0500-keyboard-row) |
 | [2295-replace-elements-in-an-array](https://github.com/annumishra8650/leetcode-submission/tree/master/2295-replace-elements-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/annumishra8650/leetcode-submission/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/annumishra8650/leetcode-submission/tree/master/3934-smallest-unique-subarray) |
@@ -173,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0405-convert-a-number-to-hexadecimal](https://github.com/annumishra8650/leetcode-submission/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/annumishra8650/leetcode-submission/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/annumishra8650/leetcode-submission/tree/master/0412-fizz-buzz) |
+| [0500-keyboard-row](https://github.com/annumishra8650/leetcode-submission/tree/master/0500-keyboard-row) |
 | [1844-replace-all-digits-with-characters](https://github.com/annumishra8650/leetcode-submission/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/annumishra8650/leetcode-submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/annumishra8650/leetcode-submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
