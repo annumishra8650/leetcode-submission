@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/annumishra8650/leetcode-submission/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/annumishra8650/leetcode-submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/annumishra8650/leetcode-submission/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1992-find-all-groups-of-farmland](https://github.com/annumishra8650/leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/annumishra8650/leetcode-submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/annumishra8650/leetcode-submission/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/annumishra8650/leetcode-submission/tree/master/2295-replace-elements-in-an-array) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/annumishra8650/leetcode-submission/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/annumishra8650/leetcode-submission/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/annumishra8650/leetcode-submission/tree/master/0404-sum-of-left-leaves) |
+| [1992-find-all-groups-of-farmland](https://github.com/annumishra8650/leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/annumishra8650/leetcode-submission/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/annumishra8650/leetcode-submission/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/annumishra8650/leetcode-submission/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/annumishra8650/leetcode-submission/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/annumishra8650/leetcode-submission/tree/master/0404-sum-of-left-leaves) |
+| [1992-find-all-groups-of-farmland](https://github.com/annumishra8650/leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -372,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/annumishra8650/leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/annumishra8650/leetcode-submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Counting Sort
 |  |
