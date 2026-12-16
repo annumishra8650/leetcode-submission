@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0405-convert-a-number-to-hexadecimal](https://github.com/annumishra8650/leetcode-submission/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/annumishra8650/leetcode-submission/tree/master/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/annumishra8650/leetcode-submission/tree/master/0441-arranging-coins) |
+| [0504-base-7](https://github.com/annumishra8650/leetcode-submission/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/annumishra8650/leetcode-submission/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/annumishra8650/leetcode-submission/tree/master/0628-maximum-product-of-three-numbers) |
 | [1352-product-of-the-last-k-numbers](https://github.com/annumishra8650/leetcode-submission/tree/master/1352-product-of-the-last-k-numbers) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/annumishra8650/leetcode-submission/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/annumishra8650/leetcode-submission/tree/master/0412-fizz-buzz) |
 | [0500-keyboard-row](https://github.com/annumishra8650/leetcode-submission/tree/master/0500-keyboard-row) |
+| [0504-base-7](https://github.com/annumishra8650/leetcode-submission/tree/master/0504-base-7) |
 | [1844-replace-all-digits-with-characters](https://github.com/annumishra8650/leetcode-submission/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/annumishra8650/leetcode-submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/annumishra8650/leetcode-submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
