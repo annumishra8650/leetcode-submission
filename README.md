@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/annumishra8650/leetcode-submission/tree/master/0500-keyboard-row) |
 | [0561-array-partition](https://github.com/annumishra8650/leetcode-submission/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/annumishra8650/leetcode-submission/tree/master/0628-maximum-product-of-three-numbers) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/annumishra8650/leetcode-submission/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [1352-product-of-the-last-k-numbers](https://github.com/annumishra8650/leetcode-submission/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/annumishra8650/leetcode-submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/annumishra8650/leetcode-submission/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
