@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/annumishra8650/leetcode-submission/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/annumishra8650/leetcode-submission/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/annumishra8650/leetcode-submission/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/annumishra8650/leetcode-submission/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/annumishra8650/leetcode-submission/tree/master/0367-valid-perfect-square) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/annumishra8650/leetcode-submission/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/annumishra8650/leetcode-submission/tree/master/0412-fizz-buzz) |
@@ -388,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/annumishra8650/leetcode-submission/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/annumishra8650/leetcode-submission/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
